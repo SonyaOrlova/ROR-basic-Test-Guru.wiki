@@ -1,0 +1,1 @@
+![hi](images/ROR-basic-Test-Guru-ER-diagram.jpg)
