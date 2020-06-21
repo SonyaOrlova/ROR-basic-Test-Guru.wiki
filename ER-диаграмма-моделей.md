@@ -1,1 +1,1 @@
-![hi](images/ROR-basic-Test-Guru-ER-diagram.jpg)
+![ER диаграмма моделей](images/ROR-basic-Test-Guru-ER-diagram.jpg)
